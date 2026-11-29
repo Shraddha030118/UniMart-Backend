@@ -1,0 +1,526 @@
+[
+  {
+    "name": "A4 Paper",
+    "category": "P",
+    "variants": [
+      {
+        "label": "1 sheet",
+        "price": 1
+      }
+    ],
+    "image": "A4_paper.jpg",
+    "description": "A4 Paper - P",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "A3 Paper",
+    "category": "P",
+    "variants": [
+      {
+        "label": "1 sheet",
+        "price": 2
+      }
+    ],
+    "image": "A3_paper.jpg",
+    "description": "A3 Paper - P",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Graph Paper",
+    "category": "P",
+    "variants": [
+      {
+        "label": "1 sheet",
+        "price": 1
+      }
+    ],
+    "image": "graph_paper.jpg",
+    "description": "Graph Paper - P",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Rough Notebook",
+    "category": "P",
+    "variants": [
+      {
+        "label": "60 pages",
+        "price": 10
+      },
+      {
+        "label": "120 pages",
+        "price": 20
+      }
+    ],
+    "image": "rough_notebook_-_10Rs___20Rs.jpg",
+    "description": "Rough Notebook - P",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Drawing Sheet",
+    "category": "A",
+    "variants": [
+      {
+        "label": "1 sheet",
+        "price": 10
+      }
+    ],
+    "image": "Drawing_Sheet.jpg",
+    "description": "Drawing Sheet - A",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Drawing Book",
+    "category": "A",
+    "variants": [
+      {
+        "label": "1 book",
+        "price": 30
+      }
+    ],
+    "image": "Drawing_book.jpg",
+    "description": "Drawing Book - A",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Gift Wrapper",
+    "category": "A",
+    "variants": [
+      {
+        "label": "1 sheet",
+        "price": 10
+      }
+    ],
+    "image": "Gift_Wrapper.jpg",
+    "description": "Gift Wrapper - A",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Brush Pen",
+    "category": "A",
+    "variants": [
+      {
+        "label": "1 pack",
+        "price": 200
+      }
+    ],
+    "image": "Brush_Pen.jpg",
+    "description": "Brush Pen - A",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Ball Pen",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Black",
+        "price": 5
+      },
+      {
+        "label": "Blue",
+        "price": 5
+      },
+      {
+        "label": "Red",
+        "price": 5
+      },
+      {
+        "label": "Green",
+        "price": 5
+      }
+    ],
+    "image": "Ball_Pen_-_Black_Blue_Red_Green.jpg",
+    "description": "Ball Pen - W",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Gel Pen",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 10
+      },
+      {
+        "label": "Premium (Black/Blue)",
+        "price": 20
+      }
+    ],
+    "image": "Gel_Pen___Black_blue_red_green_-_4Rs___5Rs___10Rs___20Rs.jpg",
+    "description": "Gel Pen - W",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Lead Pencil (0.5/0.7/0.9 mm)",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Pencil",
+        "price": 10
+      },
+      {
+        "label": "Refill leads",
+        "price": 5
+      }
+    ],
+    "image": "Lead_Pencil___0_5_mm_0_7mm_0_9mm_-_10Rs.jpg",
+    "description": "Lead Pencil (0.5/0.7/0.9 mm) - W",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Dark Pencil",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Standard",
+        "price": 5
+      },
+      {
+        "label": "6B",
+        "price": 6
+      },
+      {
+        "label": "Black Beauty",
+        "price": 10
+      }
+    ],
+    "image": "Dark_Pencil.jpg",
+    "description": "Dark Pencil - W",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Eraser",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Doms",
+        "price": 3
+      },
+      {
+        "label": "Apsara",
+        "price": 5
+      }
+    ],
+    "image": "Eraser_-3Rs___5Rs.jpg",
+    "description": "Eraser - W",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Sharpener",
+    "category": "W",
+    "variants": [
+      {
+        "label": "Apsara",
+        "price": 5
+      }
+    ],
+    "image": "Sharpener_-_5Rs.jpg",
+    "description": "Sharpener - W",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Permanent Marker",
+    "category": "W",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 25
+      }
+    ],
+    "image": "Permanent_Marker__-_25Rs.jpg",
+    "description": "Permanent Marker - W",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "CD Marker",
+    "category": "W",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 10
+      }
+    ],
+    "image": "CD_Marker_-_10Rs.jpg",
+    "description": "CD Marker - W",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Scale",
+    "category": "L",
+    "variants": [
+      {
+        "label": "15 cm",
+        "price": 5
+      },
+      {
+        "label": "30 cm",
+        "price": 12
+      }
+    ],
+    "image": "Scale_15_cm__30_cm_-_5Rs___12Rs.jpg",
+    "description": "Scale - L",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Compass",
+    "category": "L",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 20
+      }
+    ],
+    "image": "Compass_-_20Rs.jpg",
+    "description": "Compass - L",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Stick File",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 10
+      }
+    ],
+    "image": "Stick_File.jpg",
+    "description": "Stick File - F",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Button File",
+    "category": "F",
+    "variants": [
+      {
+        "label": "Basic",
+        "price": 16
+      },
+      {
+        "label": "Medium",
+        "price": 25
+      },
+      {
+        "label": "Large",
+        "price": 30
+      }
+    ],
+    "image": "Button_File.jpg",
+    "description": "Button File - F",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Exam Pad",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pad",
+        "price": 100
+      }
+    ],
+    "image": "Exam_Pad.jpg",
+    "description": "Exam Pad - F",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Cloth Clips",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pack",
+        "price": 65
+      }
+    ],
+    "image": "Cloth_Clips.jpg",
+    "description": "Cloth Clips - F",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Stapler",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 75
+      }
+    ],
+    "image": "Stapler_-_75Rs.jpg",
+    "description": "Stapler - F",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Mini Stapler",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 78
+      }
+    ],
+    "image": "Mini_Stapler_-_78Rs.jpg",
+    "description": "Mini Stapler - F",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Stapler Pins (No. 10)",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 box",
+        "price": 12
+      }
+    ],
+    "image": "No__10_Pins_-_12Rs.jpg",
+    "description": "Stapler Pins (No. 10) - F",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Binder Clip",
+    "category": "F",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 7
+      }
+    ],
+    "image": "Binder_Clip_-_7Rs.jpg",
+    "description": "Binder Clip - F",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Brown Gum Tape",
+    "category": "F",
+    "variants": [
+      {
+        "label": "Small",
+        "price": 35
+      },
+      {
+        "label": "Large",
+        "price": 50
+      }
+    ],
+    "image": "Brown_Gumtape_-_35Rs___50Rs.jpg",
+    "description": "Brown Gum Tape - F",
+    "stock": 26,
+    "isActive": true
+  },
+  {
+    "name": "Transparent Gum Tape",
+    "category": "F",
+    "variants": [
+      {
+        "label": "Small",
+        "price": 15
+      },
+      {
+        "label": "Medium",
+        "price": 35
+      },
+      {
+        "label": "Large",
+        "price": 50
+      }
+    ],
+    "image": "Transparent_Gum_Tape_-_15Rs___35Rs___50Rs.jpg",
+    "description": "Transparent Gum Tape - F",
+    "stock": 29,
+    "isActive": true
+  },
+  {
+    "name": "Fevi Bond",
+    "category": "G",
+    "variants": [
+      {
+        "label": "Small",
+        "price": 35
+      },
+      {
+        "label": "Large",
+        "price": 50
+      }
+    ],
+    "image": "Fevi_Bond_-_35Rs___50Rs.jpg",
+    "description": "Fevi Bond - G",
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Fevicol",
+    "category": "G",
+    "variants": [
+      {
+        "label": "Small",
+        "price": 5
+      },
+      {
+        "label": "Medium",
+        "price": 10
+      },
+      {
+        "label": "Large",
+        "price": 25
+      }
+    ],
+    "image": "Fevicol_-_5Rs___10Rs___25Rs.jpg",
+    "description": "Fevicol - G",
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Fevikwik",
+    "category": "G",
+    "variants": [
+      {
+        "label": "1 pc",
+        "price": 5
+      }
+    ],
+    "image": "Fevikwik_-_5Rs.jpg",
+    "description": "Fevikwik - G",
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Glue Stick",
+    "category": "G",
+    "variants": [
+      {
+        "label": "Small",
+        "price": 15
+      },
+      {
+        "label": "Large",
+        "price": 25
+      }
+    ],
+    "image": "Glue_Stick_-_15Rs___25Rs.jpg",
+    "description": "Glue Stick - G",
+    "stock": 26,
+    "isActive": true
+  }
+]

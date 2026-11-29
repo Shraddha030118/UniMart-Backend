@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uni Mart | College Stationery</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="app"></div><div id="toast"></div>
+
+<div class="modal fade" id="pm"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 id="pmt" class="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+<div class="modal-body vstack gap-2"><input type="hidden" id="pid"><div id="pinfo" class="alert alert-primary py-2 mb-1"></div>
+<label class="small fw-semibold">Product name<input id="pn" class="form-control mt-1" placeholder="Product name"></label>
+<label class="small fw-semibold">Category<select id="pc" class="form-select mt-1"></select></label>
+<div class="row g-2"><label class="col small fw-semibold">Rate (₹)<input id="pp" type="number" min="0" class="form-control mt-1" placeholder="Rate"></label>
+<label class="col small fw-semibold">Current stock<input id="ps" type="number" min="0" class="form-control mt-1" placeholder="Stock"></label></div>
+<label class="small fw-semibold">Image file name<input id="pi" class="form-control mt-1" placeholder="e.g. Stapler_-_75Rs.jpg (in images/ folder)"></label>
+<label class="small fw-semibold">Description<input id="pd" class="form-control mt-1" placeholder="Description"></label></div>
+<div class="modal-footer"><button class="btn btn-primary" onclick="saveP()">Save</button></div></div></div></div>
+
+<div class="modal fade" id="cm"><div class="modal-dialog modal-sm modal-dialog-centered"><div class="modal-content"><div class="modal-body" id="cmt"></div><div class="modal-footer"><button class="btn btn-light" data-bs-dismiss="modal">No</button><button class="btn btn-primary" onclick="askYes()">Yes</button></div></div></div></div>
+<div class="modal fade" id="rm"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Reset password</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+<div class="modal-body vstack gap-2"><input id="re" type="email" class="form-control" placeholder="Registered email"><input id="rp" type="password" class="form-control" placeholder="New password (min 6)"></div><div class="modal-footer"><button class="btn btn-primary" onclick="saveReset()">Update password</button></div></div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<!-- Shared foundation -->
+<script src="js/shared/data.js"></script>
+<script src="js/shared/auth.js"></script>
+<script src="js/shared/cart-orders.js"></script>
+<!-- Role-specific modules -->
+<script src="js/admin/stock-management.js"></script>
+<script src="js/user/pages.js"></script>
+<script src="js/admin/pages.js"></script>
+<!-- App navigation and rendering (load last) -->
+<script src="js/shared/app-shell.js"></script></body></html>
